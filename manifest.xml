@@ -6,10 +6,10 @@
   <DefaultLocale>en-US</DefaultLocale>
   <DisplayName DefaultValue="Site Discontinuation"/>
   <Description DefaultValue="Site discontinuation overview (test build)"/>
-  <IconUrl DefaultValue="https://localhost:3000/icon-32.png"/>
-  <HighResolutionIconUrl DefaultValue="https://localhost:3000/icon-64.png"/>
-  <SupportUrl DefaultValue="https://localhost:3000/taskpane.html"/>
+  <IconUrl DefaultValue="https://shohag808.github.io/Dicon-Add-ins/icon-32.png"/>
+  <HighResolutionIconUrl DefaultValue="https://shohag808.github.io/Dicon-Add-ins/icon-64.png"/>
+  <SupportUrl DefaultValue="https://shohag808.github.io/Dicon-Add-ins/taskpane.html"/>
   <Hosts><Host Name="Workbook"/></Hosts>
-  <DefaultSettings><SourceLocation DefaultValue="https://localhost:3000/taskpane.html"/></DefaultSettings>
+  <DefaultSettings><SourceLocation DefaultValue="https://shohag808.github.io/Dicon-Add-ins/taskpane.html"/></DefaultSettings>
   <Permissions>ReadWriteDocument</Permissions>
 </OfficeApp>
