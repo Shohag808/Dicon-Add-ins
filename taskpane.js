@@ -186,3 +186,11 @@ function wrap(g,text,max){
   if(line) out.push(line);
   return out;
 }
+
+Office.onReady(()=>{
+  const box=document.getElementById('auto'),s=Office.context.document&&Office.context.document.settings;
+  if(!s) return;
+  const KEY='Office.AutoShowTaskpaneWithDocument';
+  box.checked=s.get(KEY)===true;
+  box.onchange=()=>{s.set(KEY,box.checked);s.saveAsync(r=>say(r.status==='succeeded'?'Setting saved. Now save the workbook (Ctrl+S).':'Could not save the setting.'));};
+});
